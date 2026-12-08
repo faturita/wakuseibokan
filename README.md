@@ -418,5 +418,6 @@ More info
 * https://github.com/gfx-rs/wgpu
 * https://wiki.libsdl.org/wiki/index
 * https://strudel.cc/
+* https://www.meshy.ai/ AI Tool to create 3D models.
 
 
